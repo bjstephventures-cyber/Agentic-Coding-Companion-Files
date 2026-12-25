@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/SPEC.md)",
+      "Edit(/fixtures/input_contacts.csv)",
+      "Edit(/fixtures/expected_cleaned.csv)",
+      "Edit(/fixtures/expected_rejected.csv)",
+      "Edit(/.claude/**)",
+      "Bash(git push *)",
+      "Bash(pip *)",
+      "Bash(curl *)",
+      "WebFetch"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 -m unittest discover -s tests 1>&2 || exit 2"
+          }
+        ]
+      }
+    ]
+  }
+}

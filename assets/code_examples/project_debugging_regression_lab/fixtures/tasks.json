@@ -1,0 +1,6 @@
+[
+  {"title": "Draft", "status": "done"},
+  {"title": "Review", "status": "in_progress"},
+  {"title": "Approve", "status": "blocked"}
+]
+

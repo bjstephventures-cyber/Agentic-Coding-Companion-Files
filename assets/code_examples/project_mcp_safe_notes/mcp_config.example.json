@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "safe-notes": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/project_mcp_safe_notes/src/server.py"
+      ]
+    }
+  }
+}

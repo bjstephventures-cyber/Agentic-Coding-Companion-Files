@@ -1,0 +1,6 @@
+name,email,status
+"  ada   lovelace "," ADA@EXAMPLE.COM ",ACTIVE
+Grace Hopper,grace@example.com,active
+Alan Turing,alan@example.com,Pending
+No Email,not-an-email,active
+Unknown Status,user@example.com,archived

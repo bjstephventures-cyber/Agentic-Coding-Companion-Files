@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+assets/code_examples/*/output/*
+!assets/code_examples/*/output/.gitkeep

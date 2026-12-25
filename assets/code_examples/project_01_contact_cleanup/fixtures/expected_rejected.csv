@@ -1,0 +1,3 @@
+row_number,name,email,status,reason
+5,No Email,not-an-email,active,invalid email format
+6,Unknown Status,user@example.com,archived,unsupported status
